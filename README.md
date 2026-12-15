@@ -3,6 +3,8 @@ Mozilla Creative Advocacy Application for Brigitte Lewis
 
 Track II: Independent Fellows | Creative Advocacy
 
+**One is not born but becomes a cyborg** takes tools created to track and surveil human bodies and uses them to conceal an identity, question the rise of AI imperialism and do it against a fun back beat of hip hop inspired spoken word tracks. Delivered by a disembodied head with only eyebrows, eyes and lips who asks, how do we trust AI tools?
+
 Stills of my character running on localhost to ensure all my data stays in my control. She is built in collaboration with Gemini using Google's MediaPipe framework. When I look at my phone's camera, the eyebrows, eyes and lips move in synch with my own.
 
 <img width="296" height="380" alt="scream" src="https://github.com/user-attachments/assets/1f63626a-c34b-4a13-bfd3-a90c9800c57e" />
