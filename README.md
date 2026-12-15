@@ -9,7 +9,7 @@ Stills of my character running on localhost to ensure all my data stays in my co
 <img width="706" height="518" alt="smile" src="https://github.com/user-attachments/assets/d54fba34-b2d9-4380-85a7-59c01fa6ce04" />
 <img width="259" height="313" alt="mouth_open" src="https://github.com/user-attachments/assets/26ab0b07-cbae-4cd8-8138-109ab32d10c9" />
 
-<H1></H1>Work in progress</H1>
+<H1>Work in progress</H1>
 
 `<H1>How do we trust AI tools?</H1>`
 
