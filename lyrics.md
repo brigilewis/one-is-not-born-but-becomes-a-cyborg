@@ -1,8 +1,9 @@
 <H1>How do we trust AI tools?</H1>
 
-(phone is dialled, rings and a voice asks hello)
+<i>[intro]</i>
+<i>(phone is dialled, rings and a voice asks hello)
 
-(hello)
+(hello)</i>
 
 Can we trust tools?
 
