@@ -11,7 +11,7 @@ Stills of my character running on localhost to ensure all my data stays in my co
 
 <H1>Work in progress</H1>
 
-`<H1>How do we trust AI tools?</H1>`
+<b>`<H1>How do we trust AI tools?</H1>`</b>
 
 Can we trust tools?
 
