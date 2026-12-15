@@ -13,6 +13,7 @@ Stills of my character running on localhost to ensure all my data stays in my co
 
 <b>`<H1>How do we trust AI tools?</H1>`</b>
 
+<i>[intro]</i>
 <i>(phone is dialled, rings and a voice asks hello)
 
 (hello)</i>
