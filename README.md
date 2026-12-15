@@ -74,4 +74,6 @@ that using the masters tools
 is my resistance
 one is not born but becomes a cyborg
 
-"Humans must remain in control of AI" - Australian Prime Minister Albo on ABC Sydney [News]([url](https://www.abc.net.au/listen/programs/sydney-mornings/mornings/107466336)) 10/12/26 [sample](rhttps://www.facebook.com/reel/1495521239140557)
+["Humans must remain in control of AI"](https://github.com/user-attachments/assets/88dd4c94-b494-4023-b33f-23fcbe9c50bd) - Australian Prime Minister Albo on ABC Sydney
+
+
