@@ -57,27 +57,30 @@ And naming things
 putting them into categories
 patterns to identify
 is how we got stuck in this pit of a  paradigm
-American corporations stealing our art, our books and our free thought for the dream of automation
+American corporations stealing our art/ 
+our books/ 
+and our free thought for the dream of automation
 
-Pushing buttons on a board in the dark while commanding a mouse and a microphone from a corner in a room of a house
+Pushing buttons on a board in the dark/
+while commanding a mouse and a microphone/
+from a corner in a room of a house
 
-Local host
-Remote connection
+Local host/
+Remote connection/
 A new companion 
-A bot to replace human interaction 
+A bot to replace human interaction/ 
 
-CHORUS
-Open all hours for that AI slop
+[CHORUS]
+Open all hours for that AI slop/
 
 This voice
-this art
 with these tools 
 wrenched from the grip of surveillance 
-are my reckoning 
+is my reckoning 
 with how to state for the record
 that using the masters tools
 is my resistance
-one is not born but becomes a cyborg
+and one is not born but becomes a cyborg
 
 <i>[outro]</i>
 ["We need to make sure that humans remain in control in the interests of humanity"](https://github.com/user-attachments/assets/88dd4c94-b494-4023-b33f-23fcbe9c50bd) - Australian Prime Minister Albo on ABC Sydney
