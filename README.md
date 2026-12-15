@@ -32,19 +32,20 @@ the stipulations rest on mops pushed through\
 the darkest corners of the internet\
 
 Labelling our prompts\ 
-watching the streams only human traffickers and their audience want
+watching the streams\ 
+only human traffickers and their audience want
 
-Systematically selecting material to slice into AI chop 
-chunks for change 
+Systematically selecting material to slice into AI chop\ 
+chunks for change\ 
 
-$2 a day
-What a wage to pave the way for my $28 a month subscription 
+$2 a day\
+What a wage to pave the way for my $28 a month subscription\ 
 
-CHORUS
+[CHORUS]
 
-Open all hours for that AI slop
-Cats dancing like humans
-Machines talking like people
+Open all hours for that AI slop\
+cats dancing like humans\
+machines talking like people\
  
 I am complicit 
 I admit it
