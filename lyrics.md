@@ -64,7 +64,8 @@ Remote connection\
 A new companion\ 
 A bot to replace human interaction
 
-[CHORUS]\
+[CHORUS]
+
 Open all hours for that AI slop
 
 This voice\
