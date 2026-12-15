@@ -1,7 +1,7 @@
 # one-is-not-born-but-becomes-a-cyborg
 Mozilla Creative Advocacy Application for Brigitte Lewis
 
-Track II: Independent Fellows * (Wildcard)
+Track II: Independent Fellows | Creative Advocacy
 
 Stills of my character running on localhost to ensure all my data stays in my control. She is built in collaboration with Gemini using Google's MediaPipe framework. When I look at my phone's camera, the eyebrows, eyes and lips move in synch with my own.
 
