@@ -74,6 +74,7 @@ that using the masters tools
 is my resistance
 one is not born but becomes a cyborg
 
+<i>[outro]</i>
 ["We need to make sure that humans remain in control in the interests of humanity"](https://github.com/user-attachments/assets/88dd4c94-b494-4023-b33f-23fcbe9c50bd) - Australian Prime Minister Albo on ABC Sydney
 
 
