@@ -25,7 +25,7 @@ and spit out mimicry
 
 Tip toeing the line of existential threats\
 while simultaneously juggling\
-racism,misogyny,nationalism and late stage capitalism
+racism, misogyny, nationalism and late stage capitalism
 
 Kenyans, Indonesians and Colombians are contracted to clean our content\
 the stipulations rest on mops pushed through\
