@@ -17,18 +17,22 @@ Can we trust tools?
 
 AI tools cultivated for fools
 
-Tools designed to act on our behalf 
-to pull at our agency
-to complete tasks without supervision and spit out mimicry 
+Tools designed to act on our behalf\
+to pull at our agency\
+to complete tasks\ 
+without supervision\
+and spit out mimicry\ 
 
-Tip toeing the line of existential threats 
-while simultaneously juggling racism,misogyny, nationalism and late stage capitalism
+Tip toeing the line of existential threats\
+while simultaneously juggling\
+racism,misogyny,nationalism and late stage capitalism
 
-Kenyans, Indonesians and Colombians are contracted to clean our content
-and the stipulations rest on mops pushed through 
-the darkest corners of the internet
+Kenyans, Indonesians and Colombians are contracted to clean our content\
+the stipulations rest on mops pushed through\ 
+the darkest corners of the internet\
 
-Labelling our prompts, watching the streams only human traffickers and their audience want
+Labelling our prompts\ 
+watching the streams only human traffickers and their audience want
 
 Systematically selecting material to slice into AI chop 
 chunks for change 
