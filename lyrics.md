@@ -69,7 +69,7 @@ A bot to replace human interaction
 
 Open all hours for that AI slop
 
-This voice\
+This face\
 with these tools\
 wrenched from the grip of surveillance\
 is my reckoning\
