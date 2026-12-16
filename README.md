@@ -94,6 +94,6 @@ is my resistance\
 and one is not born but becomes a cyborg
 
 <i>[outro]</i>
-["We need to make sure that humans remain in control in the interests of humanity"](https://github.com/user-attachments/assets/424479e1-221f-44ef-9c4c-613149e0824c) - Australian Prime Minister Albo on ABC Sydney Radio
+["Humans must remain in control of AI"](https://github.com/user-attachments/assets/424479e1-221f-44ef-9c4c-613149e0824c) - Australian Prime Minister Albo on ABC Sydney Radio
 
 ---
