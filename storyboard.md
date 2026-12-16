@@ -12,9 +12,6 @@ My character running on localhost was built entirely on my phone using an open s
 <img width="912" height="2048" alt="char_lips_pursed" src="https://github.com/user-attachments/assets/89e3b926-2573-4af7-bfb1-2ede8244da78" />
 
 
-
-**Similarly, I can run this on my latop**
-
 **Loading One is not born but becomes a cyborg in my browser on my laptop locally**
 
 <img width="581" height="321" alt="image" src="https://github.com/user-attachments/assets/235a21bc-d0b1-42b2-9699-54107e60f494" />
