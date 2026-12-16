@@ -6,7 +6,7 @@ Our equipment includes:
 * 2 XLR mics
 * Portable speaker
 * Android phone
-* Termux application for Android
+* Terminal application for Android
 * MacBook
 * Final Cut Pro
   
