@@ -1,4 +1,4 @@
-Our equipment includes:
+<h1>Equipment and Software</h1> 
 
 * Loop station
 * Vocoder
@@ -7,6 +7,13 @@ Our equipment includes:
 * Portable speaker
 * Android phone
 * Terminal application for Android
+* MediaPipe
+* Notes application
+* Python
 * MacBook
 * Final Cut Pro
+* A physical notebook
+* A ballpoint pen
+
+
   
