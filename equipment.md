@@ -11,6 +11,7 @@
 * Notes application
 * Python
 * MacBook
+* ffmpeg
 * Final Cut Pro
 * A physical notebook
 * A ballpoint pen
