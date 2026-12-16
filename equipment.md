@@ -12,6 +12,7 @@
 * Python
 * MacBook
 * ffmpeg
+* OBS Studio
 * Final Cut Pro
 * A physical notebook
 * A ballpoint pen
