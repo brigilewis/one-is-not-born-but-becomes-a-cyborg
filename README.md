@@ -1,5 +1,5 @@
 # one-is-not-born-but-becomes-a-cyborg
-Mozilla Creative Advocacy Application for Brigitte Lewis
+Mozilla Creative Advocacy Application for Brigitte Lewis and Niccolo Palandri
 
 Track II: Independent Fellows | Creative Advocacy
 
