@@ -9,6 +9,7 @@
 * Terminal application for Android
 * MediaPipe
 * Notes application
+* Recorder application
 * Python
 * MacBook
 * ffmpeg
