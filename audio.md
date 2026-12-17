@@ -10,4 +10,4 @@ Audio samples of track 1 `<h1>How do we trust AI tools?</h1>`
 <i>[outro]</i>
 
 ["Humans must remain in control of AI"](https://github.com/user-attachments/assets/424479e1-221f-44ef-9c4c-613149e0824c) 
-- Australian Prime Minister Albo on ABC Sydney Radio
+- Australian Prime Minister Albo on ABC Sydney Radio interviewed by Hamish McDonald
