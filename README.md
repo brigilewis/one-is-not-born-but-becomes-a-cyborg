@@ -15,7 +15,8 @@ The code and the character it creates runs locally on a phone to ensure all the 
 
 <h1>Work in progress</h1>
 
-<b>`<H1>How do we trust (AI) tools?</H1>`</b>
+<H1>How do we trust AI tools?</H1>
+
 
 <i>[intro]</i>
 [hello](https://github.com/user-attachments/assets/906cbe60-4dae-460a-b902-fbe04239ccf4)
@@ -48,8 +49,8 @@ for my $28 a month subscription
 
 CHORUS\
 Open all hours for that AI slop (we machines we never stop)\
-Cats dancing like humans ( )\
-Machines talking like people ( )
+Cats dancing like humans\
+Machines talking like people\
  
 I am complicit (you’re so deep in it) #r\
 I admit it (you complete me) #r\
