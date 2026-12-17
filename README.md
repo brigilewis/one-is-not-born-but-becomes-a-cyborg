@@ -15,12 +15,10 @@ The code and the character it creates runs locally on a phone to ensure all the 
 
 <h1>Work in progress</h1>
 
-<b>`<H1>How do we trust AI tools?</H1>`</b>
+<b>`<H1>How do we trust (AI) tools?</H1>`</b>
 
 <i>[intro]</i>
-<i>(phone is dialled, rings and a voice asks hello)
-
-(hello)</i>
+[hello](https://github.com/user-attachments/assets/906cbe60-4dae-460a-b902-fbe04239ccf4)
 
 Can we trust tools?
 
