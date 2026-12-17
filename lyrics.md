@@ -41,7 +41,7 @@ machines talking like people
  
 I am complicit\
 I admit it\
-I'll ask Gemini\ 
+I'll ask Gemini
 to compare prices for KK\
 on Black Friday 
 and report back the next day\
@@ -60,7 +60,7 @@ Pushing buttons on a board in the dark\
 while commanding a mouse and a microphone\
 from a corner in a room of a house
 
-Local host\
+Localhost\
 Remote connection\
 A new companion\ 
 A bot to replace human interaction
@@ -74,7 +74,7 @@ with these tools\
 wrenched from the grip of surveillance\
 is my reckoning\
 with how to state for the record\
-that using the masters tools\
+that using the master's tools\
 is my resistance\
 and one is not born but becomes a cyborg
 
