@@ -77,7 +77,7 @@ from a corner in a room of a house
 
 Localhost\
 Remote connection\
-A new companion\ 
+A new companion\
 A bot to replace human interaction
 
 [CHORUS]
