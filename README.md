@@ -20,6 +20,8 @@ The code and the character it creates runs locally on a phone to ensure all the 
 <i>[intro]</i>
 [hello](https://github.com/user-attachments/assets/906cbe60-4dae-460a-b902-fbe04239ccf4)
 
+Can we trust AI tools?
+
 AI tools cultivated for fools
 
 Tools designed to act on our behalf\
