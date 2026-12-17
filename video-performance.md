@@ -2,4 +2,4 @@
 
 **Character Protoype**
 
-https://github.com/user-attachments/assets/9610b0a7-1e4b-4ed8-8c0e-69ff18aa5160
+https://github.com/user-attachments/assets/56e06c17-0882-4acd-9957-5ca0b00a3114
