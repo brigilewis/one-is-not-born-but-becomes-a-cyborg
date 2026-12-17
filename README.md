@@ -32,7 +32,7 @@ to complete tasks\
 without supervision\
 and spit out mimicry
 
-Tip toeing the line of existential threats
+Tip toeing the line of existential threat\
 while simultaneously juggling\
 racism, misogyny, nationalism and late stage capitalism
 
