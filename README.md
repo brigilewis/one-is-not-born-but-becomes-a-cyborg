@@ -7,7 +7,7 @@ Niccolo Palandri her co-conspirator is on music and sound.
 
 **One is not born but becomes a cyborg** takes tools created to track and surveil human bodies and uses them to conceal an identity, question the rise of AI imperialism and do it against a fun back beat of hip hop inspired spoken word tracks. Delivered by a disembodied head with only eyebrows, eyes and lips who asks, how do we trust AI tools?
 
-The code and the character it creates runs locally on a phone to ensure all the data stays in my control. She is built in collaboration with Gemini using Google's MediaPipe framework. 
+The code and the character it creates runs locally on a phone to ensure all the data stays in my control. She is built in collaboration with Gemini and tweaked by me using Google's MediaPipe framework. 
 
 **When I look at my phone's camera, the eyebrows, eyes and lips move in sync with my own**
 
