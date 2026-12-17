@@ -4,7 +4,7 @@ My character running on localhost was built entirely on my phone using an open s
 
 <img width="912" height="330" alt="http_server_android_crop" src="https://github.com/user-attachments/assets/c0d0181b-5578-43a6-8a72-e25cdf777171" />
 
-**When I look at my phone's camera, the eyebrows, eyes and lips move in synch with my own**
+**When I look at my phone's camera, the eyebrows, eyes and lips move in sync with my own**
 
 <img width="912" height="1410" alt="char_side_crop" src="https://github.com/user-attachments/assets/3bdbcc75-9ba2-4d5d-8e4c-4899eb04931c" />
 <img width="912" height="1457" alt="char_side_smile_crop" src="https://github.com/user-attachments/assets/46560c89-873e-4e64-a2c9-af0c999565ce" />
