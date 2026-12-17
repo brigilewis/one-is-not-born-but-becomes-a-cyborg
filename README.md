@@ -15,8 +15,9 @@ The code and the character it creates runs locally on a phone to ensure all the 
 
 <h1>Work in progress</h1>
 
-<H1>How do we trust AI tools?</H1>
+https://github.com/user-attachments/assets/9610b0a7-1e4b-4ed8-8c0e-69ff18aa5160
 
+<H1>How do we trust AI tools?</H1>
 
 <i>[intro]</i>
 [hello](https://github.com/user-attachments/assets/906cbe60-4dae-460a-b902-fbe04239ccf4)
