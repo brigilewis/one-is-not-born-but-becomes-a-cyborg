@@ -7,7 +7,7 @@ Track II: Independent Fellows | Creative Advocacy
 
 My code and the character it creates runs locally on my phone to ensure all my data stays in my control. She is built in collaboration with Gemini using Google's MediaPipe framework. 
 
-**When I look at my phone's camera, the eyebrows, eyes and lips move in synch with my own**
+**When I look at my phone's camera, the eyebrows, eyes and lips move in sync with my own**
 
 <img width="912" height="1410" alt="char_side_crop" src="https://github.com/user-attachments/assets/3bdbcc75-9ba2-4d5d-8e4c-4899eb04931c" />
 <img width="912" height="1457" alt="char_side_smile_crop" src="https://github.com/user-attachments/assets/46560c89-873e-4e64-a2c9-af0c999565ce" />
