@@ -33,8 +33,8 @@ for my $28 a month subscription
 CHORUS\
 Open all hours for that AI slop (we machines we never stop)\
 Cats dancing like humans\
-Machines talking like people\
- 
+Machines talking like people
+
 I am complicit (you’re so deep in it)\
 I admit it (you complete me)\
 Gemini: compare prices for KK on Black Friday\
