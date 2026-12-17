@@ -5,11 +5,13 @@ Track II: Independent Fellows | Creative Advocacy
 
 **One is not born but becomes a cyborg** takes tools created to track and surveil human bodies and uses them to conceal an identity, question the rise of AI imperialism and do it against a fun back beat of hip hop inspired spoken word tracks. Delivered by a disembodied head with only eyebrows, eyes and lips who asks, how do we trust AI tools?
 
-Stills of my character running on localhost to ensure all my data stays in my control. She is built in collaboration with Gemini using Google's MediaPipe framework. When I look at my phone's camera, the eyebrows, eyes and lips move in synch with my own.
+Stills of my character running on localhost on my phone to ensure all my data stays in my control. She is built in collaboration with Gemini using Google's MediaPipe framework. 
 
-<img width="296" height="380" alt="scream" src="https://github.com/user-attachments/assets/1f63626a-c34b-4a13-bfd3-a90c9800c57e" />
-<img width="706" height="518" alt="smile" src="https://github.com/user-attachments/assets/d54fba34-b2d9-4380-85a7-59c01fa6ce04" />
-<img width="259" height="313" alt="mouth_open" src="https://github.com/user-attachments/assets/26ab0b07-cbae-4cd8-8138-109ab32d10c9" />
+**When I look at my phone's camera, the eyebrows, eyes and lips move in synch with my own**
+
+<img width="912" height="1410" alt="char_side_crop" src="https://github.com/user-attachments/assets/3bdbcc75-9ba2-4d5d-8e4c-4899eb04931c" />
+<img width="912" height="1457" alt="char_side_smile_crop" src="https://github.com/user-attachments/assets/46560c89-873e-4e64-a2c9-af0c999565ce" />
+<img width="912" height="1398" alt="char_middle_word_crop" src="https://github.com/user-attachments/assets/bb775a07-d9bf-4010-b876-9e1b9f88b257" />
 
 <h1>Work in progress</h1>
 
