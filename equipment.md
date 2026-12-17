@@ -7,7 +7,7 @@
 * Portable speaker
 * Android phone
 * Terminal application for Android
-* MediaPipe
+* MediaPipe framework
 * Notes application
 * Recorder application
 * Python
