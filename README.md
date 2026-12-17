@@ -1,5 +1,7 @@
 # one-is-not-born-but-becomes-a-cyborg
-Mozilla Creative Advocacy Application for Brigitte Lewis (on code, words, video, design and social media) and Niccolo Palandri (on music and sound).
+Mozilla Creative Advocacy Application for Brigitte Lewis who is responsible for code, words, video, design and social media.<br>
+Niccolo Palandri her co-conspirator is on music and sound.
+</br>
 
 Track II: Independent Fellows | Creative Advocacy
 
