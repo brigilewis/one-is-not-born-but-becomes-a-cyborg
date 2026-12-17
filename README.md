@@ -5,7 +5,7 @@ Track II: Independent Fellows | Creative Advocacy
 
 **One is not born but becomes a cyborg** takes tools created to track and surveil human bodies and uses them to conceal an identity, question the rise of AI imperialism and do it against a fun back beat of hip hop inspired spoken word tracks. Delivered by a disembodied head with only eyebrows, eyes and lips who asks, how do we trust AI tools?
 
-Stills of my character running on localhost on my phone to ensure all my data stays in my control. She is built in collaboration with Gemini using Google's MediaPipe framework. 
+My code and the character it creates runs on locally on my phone to ensure all my data stays in my control. She is built in collaboration with Gemini using Google's MediaPipe framework. 
 
 **When I look at my phone's camera, the eyebrows, eyes and lips move in synch with my own**
 
