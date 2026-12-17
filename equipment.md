@@ -12,12 +12,10 @@
 * Recorder application
 * Python
 * MacBook
+* Visual Studio Code
 * ffmpeg
 * OBS Studio
 * Final Cut Pro
 * Pixelmater Pro
 * A physical notebook
 * A ballpoint pen
-
-
-  
