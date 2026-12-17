@@ -35,9 +35,9 @@ Open all hours for that AI slop (we machines we never stop)\
 Cats dancing like humans\
 Machines talking like people\
  
-I am complicit (you’re so deep in it) #r\
-I admit it (you complete me) #r\
-“Gemini: compare prices for KK on Black Friday\
+I am complicit (you’re so deep in it)\
+I admit it (you complete me)\
+Gemini: compare prices for KK on Black Friday\
 and report back the next day until Cyber Monday no longer needs to be\
 searched for, fetched or named
 
