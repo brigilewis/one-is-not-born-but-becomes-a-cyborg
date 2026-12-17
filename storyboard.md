@@ -6,11 +6,9 @@ My character running on localhost was built entirely on my phone using an open s
 
 **When I look at my phone's camera, the eyebrows, eyes and lips move in synch with my own**
 
-<img width="912" height="2048" alt="char_side" src="https://github.com/user-attachments/assets/87cb3a79-e5f9-49d8-b715-978ee417d339" />
-<img width="912" height="2048" alt="char_side_smile" src="https://github.com/user-attachments/assets/0c287410-9d5d-4998-b50d-b051a53c6f63" />
-<img width="912" height="2048" alt="char_middle_word" src="https://github.com/user-attachments/assets/d9228428-5470-4527-b224-8bf5ad60f86b" />
-<img width="912" height="2048" alt="char_lips_pursed" src="https://github.com/user-attachments/assets/89e3b926-2573-4af7-bfb1-2ede8244da78" />
-
+<img width="912" height="1410" alt="char_side_crop" src="https://github.com/user-attachments/assets/3bdbcc75-9ba2-4d5d-8e4c-4899eb04931c" />
+<img width="912" height="1457" alt="char_side_smile_crop" src="https://github.com/user-attachments/assets/46560c89-873e-4e64-a2c9-af0c999565ce" />
+<img width="912" height="1398" alt="char_middle_word_crop" src="https://github.com/user-attachments/assets/bb775a07-d9bf-4010-b876-9e1b9f88b257" />
 
 **Loading One is not born but becomes a cyborg in my browser on my laptop locally**
 
