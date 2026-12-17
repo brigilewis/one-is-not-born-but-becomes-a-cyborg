@@ -58,7 +58,7 @@ machines talking like people
  
 I am complicit\
 I admit it\
-I'll ask Gemini\ 
+I'll ask Gemini\
 to compare prices for KK\
 on Black Friday 
 and report back the next day\
