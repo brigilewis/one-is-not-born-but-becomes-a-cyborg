@@ -28,7 +28,7 @@ Watch the prototype demo by clicking the image
 <i>[intro]</i>
 [hello](https://github.com/user-attachments/assets/906cbe60-4dae-460a-b902-fbe04239ccf4)
 
-Can we trust AI tools\
+Can we trust AI tools?\
 tools cultivated for fools\
 designed to act on our behalf\
 to complete tasks without supervision\
