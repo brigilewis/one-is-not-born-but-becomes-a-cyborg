@@ -23,12 +23,12 @@ The code and the character it creates runs locally on a phone to ensure all the 
 
 Watch the prototype demo by clicking the image
 
-<H1>How do we trust AI tools?</H1>
+<H1>Can we trust AI tools?</H1>
 
 <i>[intro]</i>
 [hello](https://github.com/user-attachments/assets/906cbe60-4dae-460a-b902-fbe04239ccf4)
 
-How do we trust AI tools\
+Can we trust AI tools\
 tools cultivated for fools\
 designed to act on our behalf\
 to complete tasks without supervision\
