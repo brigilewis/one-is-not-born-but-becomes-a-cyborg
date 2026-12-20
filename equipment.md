@@ -4,6 +4,8 @@
 * Vocoder
 * Keyboard
 * 2 XLR mics
+* Digital mixer
+* Headphones
 * Portable speaker
 * Android phone
 * Terminal application for Android
@@ -15,6 +17,7 @@
 * Visual Studio Code
 * ffmpeg
 * OBS Studio
+* Logic Pro
 * Final Cut Pro
 * Pixelmater Pro
 * A physical notebook
