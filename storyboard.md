@@ -1,4 +1,4 @@
-My character running on localhost was built entirely on my phone using an open source terminal app and Google's MediaPipe framework. She was built in collaboration with Gemini. One of my aims was to be as mobile as possible and stay away from my laptop while building and writing, at least initially, so I could have a less interfaced and more embodied experience. Being in the world while creating, rather than staring at a laptop which I already do for eight hours a day is important to me and influences the art I create.
+My character running on localhost was built entirely on my phone using an open source terminal app and Google's MediaPipe framework. She was intentionally built in collaboration with Gemini. One of my aims was to be as mobile as possible and stay away from my laptop while building and writing, at least initially, so I could have a less interfaced and more embodied experience. Being in the world while creating, rather than staring at a laptop which I already do for eight hours a day is important to me and influences the art I create.
 
 **Starting a python server in a terminal on my phone to run my code locally**
 
