@@ -52,7 +52,7 @@ chunks for change\
 $2 a day\
 What a wage\
 to pave the way\
-for my $28 a month subscription
+for my $30 a month subscription
 
 CHORUS\
 Open all hours for that AI slop (we machines we never stop)\
