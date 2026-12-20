@@ -19,3 +19,13 @@
 * Pixelmater Pro
 * A physical notebook
 * A ballpoint pen
+
+<h1>Design Diagram of Equipment Setup for At Home Production</h1>
+
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/1d76b814-3907-4bfb-9cde-4814dbba3864" />
+
+<i>Design diagram created by Gemini.</i>
+
+<h1>Design Diagram of Equipment Setup for Live Performance</h1>
+
+Coming soon...
